@@ -1,0 +1,100 @@
+{
+  "mode": "selftest",
+  "checks": [
+    {
+      "name": "poisson_20_exact",
+      "n": 100000,
+      "mean": 19.99476,
+      "theory_mean": 20,
+      "var": 20.05826,
+      "theory_var": 20,
+      "skew": 0.220538982087124,
+      "theory_skew": 0.22360679774997896,
+      "min": 4,
+      "max": 41,
+      "z_mean": -0.3705239533417917
+    },
+    {
+      "name": "poisson_20_legacy_gauss",
+      "n": 100000,
+      "mean": 20.00879,
+      "theory_mean": 20,
+      "var": 20.12543,
+      "theory_var": 20,
+      "skew": -0.004486769613465877,
+      "theory_skew": 0,
+      "min": 1,
+      "max": 40,
+      "z_mean": 0.6215468606630591
+    },
+    {
+      "name": "poisson_100_ptrs",
+      "n": 100000,
+      "mean": 99.99207,
+      "theory_mean": 100,
+      "var": 99.72771,
+      "theory_var": 100,
+      "skew": 0.08851073261086091,
+      "theory_skew": 0.1,
+      "min": 59,
+      "max": 144,
+      "z_mean": -0.2507686184514084
+    },
+    {
+      "name": "poisson_1e6_ptrs",
+      "n": 100000,
+      "mean": 999996.81278,
+      "theory_mean": 1000000,
+      "var": 1001152.99486,
+      "theory_var": 1000000,
+      "skew": -0.01683325240893589,
+      "theory_skew": 0.001,
+      "min": 995484,
+      "max": 1004144,
+      "z_mean": -1.0078874603926178
+    },
+    {
+      "name": "binom_500_0.04_btrs",
+      "n": 100000,
+      "mean": 20.00522,
+      "theory_mean": 20,
+      "var": 19.05318,
+      "theory_var": 19.2,
+      "skew": 0.2087355948713558,
+      "theory_skew": 0.2099603137103137,
+      "min": 4,
+      "max": 42,
+      "z_mean": 0.3767210506463271
+    },
+    {
+      "name": "binom_2000_0.3_btrs",
+      "n": 100000,
+      "mean": 600.06993,
+      "theory_mean": 600,
+      "var": 421.15337,
+      "theory_var": 420,
+      "skew": 0.032785636975240784,
+      "theory_skew": 0.019518001458970667,
+      "min": 513,
+      "max": 694,
+      "z_mean": 1.0790433262848993
+    },
+    {
+      "name": "binom_1e6_4e-6_geom",
+      "n": 100000,
+      "mean": 4.00789,
+      "theory_mean": 4,
+      "var": 4.01179,
+      "theory_var": 3.999984,
+      "skew": 0.5143206351046612,
+      "theory_skew": 0.49999699999499997,
+      "min": 0,
+      "max": 16,
+      "z_mean": 1.247521031980942
+    },
+    {
+      "poisson_gauss_fallback": 0,
+      "binom_gauss_fallback": 0
+    }
+  ]
+}

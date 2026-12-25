@@ -1,0 +1,131 @@
+{
+  "problem": "PC-013080",
+  "file_count": 25,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 765,
+      "sha256": "4036e80e8b5a8813ec8844e39250691a2dc4ed1740824186081c5f83384f9647"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6770,
+      "sha256": "18b096bad46c307e0806e494d6f8668abbd66065a5ea4b0ad327c77554a91302"
+    },
+    {
+      "path": "archive/results_0.json.gz",
+      "bytes": 47393,
+      "sha256": "32ee16985c7a38a98ff9d69875d8f3814579f1b6e09c58e80c577012ccad024f"
+    },
+    {
+      "path": "archive/results_1.json.gz",
+      "bytes": 322528,
+      "sha256": "0f1e5b5787c0365661933ebe691c06b6d8efba31e1f52c30a4653ff8e42f2e39"
+    },
+    {
+      "path": "archive/results_2.json.gz",
+      "bytes": 118507,
+      "sha256": "8c0693d0f43c058f8bb1f3551efb5ec6311534331fe4007fe174d27fb4310bfa"
+    },
+    {
+      "path": "archive/results_3.json.gz",
+      "bytes": 525756,
+      "sha256": "f60315a3c636d7da51f18431620f5fd55a98bfb0adf610dcc6f6d0d43a0f0769"
+    },
+    {
+      "path": "archive/solve.cpp",
+      "bytes": 6004,
+      "sha256": "eb9117c3be7b989bfe373b042ef57ac9814f60a81a3755320133a23330f0ece7"
+    },
+    {
+      "path": "data/archive_audit.json",
+      "bytes": 12565,
+      "sha256": "5b540a4db3c5e3040a58128c8ebb5fa0789b898a51c4d21ad91588b4a4f86100"
+    },
+    {
+      "path": "data/exp0_selftest.json",
+      "bytes": 2287,
+      "sha256": "dab0aaea489ce2444625cad2b7622f9610c39b5a9f8adbee719c3d9b510e748a"
+    },
+    {
+      "path": "data/exp1_legacy_repro_summary.json",
+      "bytes": 17838,
+      "sha256": "e8ed3b43876d0434c3cee9a601363593442bc71eabc34336fb27286ffbb8e687"
+    },
+    {
+      "path": "data/exp2_fixed_summary.json",
+      "bytes": 105466,
+      "sha256": "01e81985d042c4860adce8a19a151e14625ffe07b1e5548359e83beb250ed67c"
+    },
+    {
+      "path": "data/exp3_convergence.json",
+      "bytes": 153400,
+      "sha256": "be45613f78e5969dde991fe3401e2bbc0ba719fd8998ab164c15bff6334ead33"
+    },
+    {
+      "path": "data/exp4_ablation.json",
+      "bytes": 8094,
+      "sha256": "ee9082ec1996102c6736f1c9c68946a083add170df9bfd1a61ef2acae472143d"
+    },
+    {
+      "path": "data/exp5_adiabatic_sigma_scan.json",
+      "bytes": 37805,
+      "sha256": "2a3fecef19266c778495fff3594fbff9eaac1438e9091b2fe41ebcfbd3454319"
+    },
+    {
+      "path": "data/exp6_energy_depleted.json",
+      "bytes": 49094,
+      "sha256": "bf3713766b11ac88df87bfc4564ae768844c166a0454aea053efeb0ef95e2e37"
+    },
+    {
+      "path": "data/exp7_controls.json",
+      "bytes": 30546,
+      "sha256": "95c93583d29627278e96b3df3b6dfcbe76f1b863c994801ddef93aaa53bfe8d4"
+    },
+    {
+      "path": "data/literature_checks.json",
+      "bytes": 12524,
+      "sha256": "a3ee991c0e658e8468b6af12bc39ac09059b0a7e3a77216d07e0ebe695a45a99"
+    },
+    {
+      "path": "log.md",
+      "bytes": 6024,
+      "sha256": "4ed715fe124e09931c1a35aefc99b8bb2cc062e831c50268909dcfcae04d073f"
+    },
+    {
+      "path": "manifests/archive_manifest.json",
+      "bytes": 2146,
+      "sha256": "a0c3427e3994442bf739cb2ce9abbe4a20fa75ba96978f93e6ed7ce44009ebc0"
+    },
+    {
+      "path": "proof.md",
+      "bytes": 43315,
+      "sha256": "7be9f0c3ee221339c70df1b97fdfeb1be2b09f3dd18eee51c6495ef7e015924e"
+    },
+    {
+      "path": "solve_fixed.cpp.gz",
+      "bytes": 10773,
+      "sha256": "880779aba93b38896d17fde52757e80a21de966078b7802404c3032fdf6012b4"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 4982,
+      "sha256": "de965af30bb5be9d4362e0a0a1410538d74b6ba6d3623b5f145a05883d0820bb"
+    },
+    {
+      "path": "trace/events.jsonl",
+      "bytes": 43023,
+      "sha256": "3b3c399a0a572b6adf274391bc194dac54d8bdc4e883429fbf33118f1a9d35e7"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 20183,
+      "sha256": "7da7d327f0da4ccf33a6911d31e15ad02aafb8a860bfec7482bc5ae9a6840e61"
+    },
+    {
+      "path": "verify.sh",
+      "bytes": 184,
+      "sha256": "5387ba2df5ff6af49e414d90817694dc794c10794a189090881d61c134ed0bb0"
+    }
+  ]
+}

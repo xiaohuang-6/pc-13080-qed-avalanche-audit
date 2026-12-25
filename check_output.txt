@@ -1,0 +1,1 @@
+{"archive_rows": 8192, "balanced_dollars": "PASS", "c3_over_2p53": 1023, "c6_noncritical": 22, "c6_subsample_crossings": 3, "claim": "partial result", "live_solver_replay": "PASS", "manifest_sha256": "PASS", "problem": "PC-013080", "status": "PASS", "tamper_tests_passed": 14, "tamper_tests_total": 14}

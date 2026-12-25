@@ -1,0 +1,73 @@
+{
+  "problem": "PC-013080",
+  "short_id": "PC-13080",
+  "files": [
+    {
+      "path": "archive/solve.cpp",
+      "bytes": 6004,
+      "sha256": "eb9117c3be7b989bfe373b042ef57ac9814f60a81a3755320133a23330f0ece7",
+      "source_bytes": 6004,
+      "source_sha256": "eb9117c3be7b989bfe373b042ef57ac9814f60a81a3755320133a23330f0ece7"
+    },
+    {
+      "path": "archive/results_0.json.gz",
+      "compressed_bytes": 47393,
+      "compressed_sha256": "32ee16985c7a38a98ff9d69875d8f3814579f1b6e09c58e80c577012ccad024f",
+      "uncompressed_bytes": 1384881,
+      "uncompressed_sha256": "4358c4bc3756e80f734a98ff1bc0b2c6066430c040d51d4d18ae8098a37b9727",
+      "task": 0,
+      "requested": 2048,
+      "completed": 2048,
+      "failed": 0,
+      "cases": [
+        0,
+        1
+      ]
+    },
+    {
+      "path": "archive/results_1.json.gz",
+      "compressed_bytes": 322528,
+      "compressed_sha256": "0f1e5b5787c0365661933ebe691c06b6d8efba31e1f52c30a4653ff8e42f2e39",
+      "uncompressed_bytes": 1827864,
+      "uncompressed_sha256": "3bcd5a12db298a9348c557076f6e4ee885e55f16b774643bf33f7e7183230793",
+      "task": 1,
+      "requested": 2048,
+      "completed": 2048,
+      "failed": 0,
+      "cases": [
+        2,
+        3
+      ]
+    },
+    {
+      "path": "archive/results_2.json.gz",
+      "compressed_bytes": 118507,
+      "compressed_sha256": "8c0693d0f43c058f8bb1f3551efb5ec6311534331fe4007fe174d27fb4310bfa",
+      "uncompressed_bytes": 1402273,
+      "uncompressed_sha256": "5f7eb463e2293ba917d959d949fc098fc24cad9ddae9a85024eaa09a24beb722",
+      "task": 2,
+      "requested": 2048,
+      "completed": 2048,
+      "failed": 0,
+      "cases": [
+        4,
+        5
+      ]
+    },
+    {
+      "path": "archive/results_3.json.gz",
+      "compressed_bytes": 525756,
+      "compressed_sha256": "f60315a3c636d7da51f18431620f5fd55a98bfb0adf610dcc6f6d0d43a0f0769",
+      "uncompressed_bytes": 1629531,
+      "uncompressed_sha256": "e90d3eca8a45055576f8a6a8dfe563442e7fd156f7a520f2ac42ec4b3dc3d599",
+      "task": 3,
+      "requested": 2048,
+      "completed": 2048,
+      "failed": 0,
+      "cases": [
+        6,
+        7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1394 @@
+{
+  "zero_drive": {
+    "problem": "PC-13080",
+    "mode": "ode",
+    "dt": 0.002,
+    "t_end": 40,
+    "t0": 20,
+    "sigma": 6,
+    "critical": 1000000,
+    "reps": 1,
+    "crn": false,
+    "comp_risks": true,
+    "excess_seed": true,
+    "exact_poisson": true,
+    "fixed_eps": 0.23,
+    "cases": [
+      {
+        "case": 0,
+        "a": 0,
+        "b": 0,
+        "drive": 0.5,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.23,
+          "sd": 0,
+          "se": 0,
+          "min": 0.23,
+          "median": 0.23,
+          "max": 0.23
+        }
+      },
+      {
+        "case": 4,
+        "a": 0,
+        "b": 1,
+        "drive": 0.5,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 0.999999000001,
+          "sd": 0,
+          "se": 0,
+          "min": 0.999999000001,
+          "median": 0.999999000001,
+          "max": 0.999999000001
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 0.999999500000375,
+          "sd": 0,
+          "se": 0,
+          "min": 0.999999500000375,
+          "median": 0.999999500000375,
+          "max": 0.999999500000375
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 0.999999000001,
+          "sd": 0,
+          "se": 0,
+          "min": 0.999999000001,
+          "median": 0.999999000001,
+          "max": 0.999999000001
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.23,
+          "sd": 0,
+          "se": 0,
+          "min": 0.23,
+          "median": 0.23,
+          "max": 0.23
+        }
+      }
+    ],
+    "incomplete": 0,
+    "total_poisson_gauss_calls": 0,
+    "total_binom_gauss_calls": 0,
+    "elapsed_s": 0.021400277968496084
+  },
+  "zero_conversion": {
+    "problem": "PC-13080",
+    "mode": "fixed",
+    "dt": 0.002,
+    "t_end": 40,
+    "t0": 20,
+    "sigma": 6,
+    "critical": 1000000,
+    "reps": 256,
+    "crn": false,
+    "comp_risks": true,
+    "excess_seed": true,
+    "exact_poisson": true,
+    "fixed_eps": 0.25,
+    "cases": [
+      {
+        "case": 2,
+        "a": 2,
+        "b": 0,
+        "drive": 1.7,
+        "completed": 256,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 256,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 256,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 256,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 256,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 256,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "finalLeptons": {
+          "n": 256,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 256,
+          "mean": 17.18359375,
+          "sd": 3.227559688699443,
+          "se": 0.2017224805437152,
+          "min": 8,
+          "median": 17,
+          "max": 28
+        },
+        "escape": {
+          "n": 256,
+          "mean": 0.25,
+          "sd": 0,
+          "se": 0,
+          "min": 0.25,
+          "median": 0.25,
+          "max": 0.25
+        }
+      },
+      {
+        "case": 6,
+        "a": 2,
+        "b": 1,
+        "drive": 1.7,
+        "completed": 256,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 256,
+          "mean": 0.9999990000009998,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9999990000009998,
+          "median": 0.9999990000009998,
+          "max": 0.9999990000009998
+        },
+        "peakFieldRatio": {
+          "n": 256,
+          "mean": 0.9999995000003749,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9999995000003749,
+          "median": 0.9999995000003749,
+          "max": 0.9999995000003749
+        },
+        "peakTime": {
+          "n": 256,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 256,
+          "mean": 0.9999990000009998,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9999990000009998,
+          "median": 0.9999990000009998,
+          "max": 0.9999990000009998
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 256,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "finalLeptons": {
+          "n": 256,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 256,
+          "mean": 17.17578125,
+          "sd": 3.4726324104118964,
+          "se": 0.21703952565074353,
+          "min": 10,
+          "median": 17,
+          "max": 30
+        },
+        "escape": {
+          "n": 256,
+          "mean": 0.25,
+          "sd": 0,
+          "se": 0,
+          "min": 0.25,
+          "median": 0.25,
+          "max": 0.25
+        }
+      }
+    ],
+    "incomplete": 0,
+    "total_poisson_gauss_calls": 0,
+    "total_binom_gauss_calls": 0,
+    "elapsed_s": 0.03589607204776257
+  },
+  "zero_conversion_analytic": {
+    "final_mean_G_b0": 0.8294434455562707,
+    "peak_mean_G_b0": 13.656287845036923,
+    "final_mean_G_b1": 0.8294428980877754,
+    "peak_mean_G_b1": 13.656278741334106
+  },
+  "zero_escape": {
+    "problem": "PC-13080",
+    "mode": "ode",
+    "dt": 0.001,
+    "t_end": 40,
+    "t0": 20,
+    "sigma": 6,
+    "critical": 1000000,
+    "reps": 1,
+    "crn": false,
+    "comp_risks": true,
+    "excess_seed": true,
+    "exact_poisson": true,
+    "fixed_eps": 0,
+    "cases": [
+      {
+        "case": 2,
+        "a": 2,
+        "b": 0,
+        "drive": 1.7,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 1,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 1,
+          "mean": 20.301000000000002,
+          "sd": 0,
+          "se": 0,
+          "min": 20.301000000000002,
+          "median": 20.301000000000002,
+          "max": 20.301000000000002
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 64356256349.41889,
+          "sd": 0,
+          "se": 0,
+          "min": 64356256349.41889,
+          "median": 64356256349.41889,
+          "max": 64356256349.41889
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 64356256349.41889,
+          "sd": 0,
+          "se": 0,
+          "min": 64356256349.41889,
+          "median": 64356256349.41889,
+          "max": 64356256349.41889
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 454480112363.3742,
+          "sd": 0,
+          "se": 0,
+          "min": 454480112363.3742,
+          "median": 454480112363.3742,
+          "max": 454480112363.3742
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        }
+      },
+      {
+        "case": 3,
+        "a": 3,
+        "b": 0,
+        "drive": 2.3,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 1,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 1,
+          "mean": 17.552,
+          "sd": 0,
+          "se": 0,
+          "min": 17.552,
+          "median": 17.552,
+          "max": 17.552
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 1.5892442272923598e+21,
+          "sd": 0,
+          "se": 0,
+          "min": 1.5892442272923598e+21,
+          "median": 1.5892442272923598e+21,
+          "max": 1.5892442272923598e+21
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 1.5892442272923598e+21,
+          "sd": 0,
+          "se": 0,
+          "min": 1.5892442272923598e+21,
+          "median": 1.5892442272923598e+21,
+          "max": 1.5892442272923598e+21
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 1.0310512290562262e+22,
+          "sd": 0,
+          "se": 0,
+          "min": 1.0310512290562262e+22,
+          "median": 1.0310512290562262e+22,
+          "max": 1.0310512290562262e+22
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        }
+      }
+    ],
+    "incomplete": 0,
+    "total_poisson_gauss_calls": 0,
+    "total_binom_gauss_calls": 0,
+    "elapsed_s": 0.033420089981518686
+  },
+  "fixed_small_smoke": {
+    "problem": "PC-13080",
+    "mode": "fixed",
+    "dt": 0.005,
+    "t_end": 40,
+    "t0": 20,
+    "sigma": 6,
+    "critical": 1000000,
+    "reps": 1,
+    "crn": false,
+    "comp_risks": true,
+    "excess_seed": true,
+    "exact_poisson": true,
+    "fixed_eps": -1,
+    "incomplete": 0,
+    "total_poisson_gauss_calls": 2371,
+    "total_binom_gauss_calls": 8887,
+    "elapsed_s": 0.03398622095119208,
+    "cases": [
+      {
+        "case": 0,
+        "a": 0,
+        "b": 0,
+        "drive": 0.5,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 7,
+          "sd": 0,
+          "se": 0,
+          "min": 7,
+          "median": 7,
+          "max": 7
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.16261477422058507,
+          "sd": 0,
+          "se": 0,
+          "min": 0.16261477422058507,
+          "median": 0.16261477422058507,
+          "max": 0.16261477422058507
+        }
+      },
+      {
+        "case": 1,
+        "a": 1,
+        "b": 0,
+        "drive": 1.1,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 28,
+          "sd": 0,
+          "se": 0,
+          "min": 28,
+          "median": 28,
+          "max": 28
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 63,
+          "sd": 0,
+          "se": 0,
+          "min": 63,
+          "median": 63,
+          "max": 63
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.363621146731917,
+          "sd": 0,
+          "se": 0,
+          "min": 0.363621146731917,
+          "median": 0.363621146731917,
+          "max": 0.363621146731917
+        }
+      },
+      {
+        "case": 2,
+        "a": 2,
+        "b": 0,
+        "drive": 1.7,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 1,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 1,
+          "mean": 21.31,
+          "sd": 0,
+          "se": 0,
+          "min": 21.31,
+          "median": 21.31,
+          "max": 21.31
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 1082348268,
+          "sd": 0,
+          "se": 0,
+          "min": 1082348268,
+          "median": 1082348268,
+          "max": 1082348268
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 69172761,
+          "sd": 0,
+          "se": 0,
+          "min": 69172761,
+          "median": 69172761,
+          "max": 69172761
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 3829188820,
+          "sd": 0,
+          "se": 0,
+          "min": 3829188820,
+          "median": 3829188820,
+          "max": 3829188820
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.22072930696554266,
+          "sd": 0,
+          "se": 0,
+          "min": 0.22072930696554266,
+          "median": 0.22072930696554266,
+          "max": 0.22072930696554266
+        }
+      },
+      {
+        "case": 3,
+        "a": 3,
+        "b": 0,
+        "drive": 2.3,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 1,
+        "hit_double_limit": 1,
+        "poisson_gauss_calls": 2371,
+        "binom_gauss_calls": 8887,
+        "peakRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "criticalTime": {
+          "n": 1,
+          "mean": 18.22,
+          "sd": 0,
+          "se": 0,
+          "min": 18.22,
+          "median": 18.22,
+          "max": 18.22
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 2.463540725184217e+18,
+          "sd": 0,
+          "se": 0,
+          "min": 2.463540725184217e+18,
+          "median": 2.463540725184217e+18,
+          "max": 2.463540725184217e+18
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 71085665323829152,
+          "sd": 0,
+          "se": 0,
+          "min": 71085665323829152,
+          "median": 71085665323829152,
+          "max": 71085665323829152
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 7.242248949151425e+18,
+          "sd": 0,
+          "se": 0,
+          "min": 7.242248949151425e+18,
+          "median": 7.242248949151425e+18,
+          "max": 7.242248949151425e+18
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.3126938764499744,
+          "sd": 0,
+          "se": 0,
+          "min": 0.3126938764499744,
+          "median": 0.3126938764499744,
+          "max": 0.3126938764499744
+        }
+      },
+      {
+        "case": 4,
+        "a": 0,
+        "b": 1,
+        "drive": 0.5,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 0.999999000001,
+          "sd": 0,
+          "se": 0,
+          "min": 0.999999000001,
+          "median": 0.999999000001,
+          "max": 0.999999000001
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 0.999999500000375,
+          "sd": 0,
+          "se": 0,
+          "min": 0.999999500000375,
+          "median": 0.999999500000375,
+          "max": 0.999999500000375
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 0.999999000001,
+          "sd": 0,
+          "se": 0,
+          "min": 0.999999000001,
+          "median": 0.999999000001,
+          "max": 0.999999000001
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 3,
+          "sd": 0,
+          "se": 0,
+          "min": 3,
+          "median": 3,
+          "max": 3
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.3251854788949085,
+          "sd": 0,
+          "se": 0,
+          "min": 0.3251854788949085,
+          "median": 0.3251854788949085,
+          "max": 0.3251854788949085
+        }
+      },
+      {
+        "case": 5,
+        "a": 1,
+        "b": 1,
+        "drive": 1.1,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 0,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 0.9999990000009997,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9999990000009997,
+          "median": 0.9999990000009997,
+          "max": 0.9999990000009997
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 0.9999995000003749,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9999995000003749,
+          "median": 0.9999995000003749,
+          "max": 0.9999995000003749
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 0.9999990000009997,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9999990000009997,
+          "median": 0.9999990000009997,
+          "max": 0.9999990000009997
+        },
+        "criticalTime": {
+          "n": 0,
+          "mean": 0,
+          "sd": 0,
+          "se": 0,
+          "min": 0,
+          "median": 0,
+          "max": 0
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 4,
+          "sd": 0,
+          "se": 0,
+          "min": 4,
+          "median": 4,
+          "max": 4
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 1,
+          "sd": 0,
+          "se": 0,
+          "min": 1,
+          "median": 1,
+          "max": 1
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 20,
+          "sd": 0,
+          "se": 0,
+          "min": 20,
+          "median": 20,
+          "max": 20
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.28954621138234465,
+          "sd": 0,
+          "se": 0,
+          "min": 0.28954621138234465,
+          "median": 0.28954621138234465,
+          "max": 0.28954621138234465
+        }
+      },
+      {
+        "case": 6,
+        "a": 2,
+        "b": 1,
+        "drive": 1.7,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 1,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 0.9920217972774458,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9920217972774458,
+          "median": 0.9920217972774458,
+          "max": 0.9920217972774458
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 0.9960029102755904,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9960029102755904,
+          "median": 0.9960029102755904,
+          "max": 0.9960029102755904
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 19.725,
+          "sd": 0,
+          "se": 0,
+          "min": 19.725,
+          "median": 19.725,
+          "max": 19.725
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 0.9882223658438727,
+          "sd": 0,
+          "se": 0,
+          "min": 0.9882223658438727,
+          "median": 0.9882223658438727,
+          "max": 0.9882223658438727
+        },
+        "criticalTime": {
+          "n": 1,
+          "mean": 22.545,
+          "sd": 0,
+          "se": 0,
+          "min": 22.545,
+          "median": 22.545,
+          "max": 22.545
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 1562544,
+          "sd": 0,
+          "se": 0,
+          "min": 1562544,
+          "median": 1562544,
+          "max": 1562544
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 254002,
+          "sd": 0,
+          "se": 0,
+          "min": 254002,
+          "median": 254002,
+          "max": 254002
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 7602034,
+          "sd": 0,
+          "se": 0,
+          "min": 7602034,
+          "median": 7602034,
+          "max": 7602034
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.12429346106125128,
+          "sd": 0,
+          "se": 0,
+          "min": 0.12429346106125128,
+          "median": 0.12429346106125128,
+          "max": 0.12429346106125128
+        }
+      },
+      {
+        "case": 7,
+        "a": 3,
+        "b": 1,
+        "drive": 2.3,
+        "completed": 1,
+        "failed": 0,
+        "n_crit": 1,
+        "hit_double_limit": 0,
+        "poisson_gauss_calls": 0,
+        "binom_gauss_calls": 0,
+        "peakRatio": {
+          "n": 1,
+          "mean": 0.7758059847007711,
+          "sd": 0,
+          "se": 0,
+          "min": 0.7758059847007711,
+          "median": 0.7758059847007711,
+          "max": 0.7758059847007711
+        },
+        "peakFieldRatio": {
+          "n": 1,
+          "mean": 0.8807984926762596,
+          "sd": 0,
+          "se": 0,
+          "min": 0.8807984926762596,
+          "median": 0.8807984926762596,
+          "max": 0.8807984926762596
+        },
+        "peakTime": {
+          "n": 1,
+          "mean": 17.25,
+          "sd": 0,
+          "se": 0,
+          "min": 17.25,
+          "median": 17.25,
+          "max": 17.25
+        },
+        "atT0Ratio": {
+          "n": 1,
+          "mean": 0.1861084900832091,
+          "sd": 0,
+          "se": 0,
+          "min": 0.1861084900832091,
+          "median": 0.1861084900832091,
+          "max": 0.1861084900832091
+        },
+        "criticalTime": {
+          "n": 1,
+          "mean": 18.275000000000002,
+          "sd": 0,
+          "se": 0,
+          "min": 18.275000000000002,
+          "median": 18.275000000000002,
+          "max": 18.275000000000002
+        },
+        "maxLeptons": {
+          "n": 1,
+          "mean": 6041488,
+          "sd": 0,
+          "se": 0,
+          "min": 6041488,
+          "median": 6041488,
+          "max": 6041488
+        },
+        "finalLeptons": {
+          "n": 1,
+          "mean": 571586,
+          "sd": 0,
+          "se": 0,
+          "min": 571586,
+          "median": 571586,
+          "max": 571586
+        },
+        "maxPhotons": {
+          "n": 1,
+          "mean": 32247554,
+          "sd": 0,
+          "se": 0,
+          "min": 32247554,
+          "median": 32247554,
+          "max": 32247554
+        },
+        "escape": {
+          "n": 1,
+          "mean": 0.14686366044616364,
+          "sd": 0,
+          "se": 0,
+          "min": 0.14686366044616364,
+          "median": 0.14686366044616364,
+          "max": 0.14686366044616364
+        }
+      }
+    ]
+  }
+}

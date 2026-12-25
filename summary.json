@@ -1,0 +1,82 @@
+{
+  "problem": "PC-013080",
+  "short_id": "PC-13080",
+  "claim": "partial result",
+  "title": "Partial result: forensic audit, exact branching/screening theorems, and repaired portable C++17 solver for PC-13080 synthetic QED-avalanche benchmark",
+  "experimental_problem_status": "open",
+  "archive_reproduction": {
+    "shards": 4,
+    "total_rows": 8192,
+    "cases": 8,
+    "reps_per_case": 1024,
+    "failed": 0,
+    "ncrit_flag_mismatches": 0,
+    "max_abs_peakRatio_diff": 4.998746971907053e-10,
+    "max_abs_escape_diff": 4.988711110875954e-10,
+    "max_abs_criticalTime_diff": 3.552713678800501e-15,
+    "escape_mismatches_across_cases_same_rep": 0,
+    "legacy_case3_over_2p53": 1023,
+    "legacy_gaussian_fallback_calls": 151075483,
+    "case6_subsample_critical_crossings": 3,
+    "case6_archive_noncritical": 22
+  },
+  "bugs_fixed": [
+    "B1: competing photon conversion/escape independent Poisson + priority clamping -> exact Multinomial kernel",
+    "B2: bulk-lepton escape rate eps*L clamped to L-1 -> exact Binomial(L-1, 1-exp(-eps*dt))",
+    "B3: biased discontinuous Gaussian switch at lambda>=20 -> exact Knuth + Hormann PTRS Poisson and geometric + BTRS Binomial (0 fallbacks in cases 0,1,2,4,5,6,7)",
+    "B4: unflagged IEEE-754 double >2^53 integer precision loss -> explicit hit_double_limit and fallback counters",
+    "B5: missing case index in RNG seed -> splitmix64(pc, case, rep) independent seeding plus explicit --crn option",
+    "B6: broken --small smoke mode ending at t=4 -> full-pulse [0,40] smoke test exercising screening",
+    "B7: unsafe atoi(getenv(\"RUNS\")) segfault -> safe default with validation",
+    "B8: setprecision(9) truncation, snapshot aliasing, pre-step criticalTime -> setprecision(17) and post-step timestamp",
+    "B9: non-portable bits/stdc++.h, -march=znver3, libstdc++ distributions, LWG-2524 -> portable C++17 explicit samplers",
+    "B10: misleading JSON key documentation -> explicit leptons vs pairs and peakFieldRatio vs peakRatio"
+  ],
+  "key_numbers": {
+    "case7_archive_peakRatio_mean": 0.7729720437431641,
+    "case7_archive_peakRatio_se": 0.0010182549713563548,
+    "case7_fixed_indep_peakRatio_mean": 0.7708139971193597,
+    "case7_fixed_indep_peakRatio_se": 0.0009527488483239524,
+    "case7_fixed_crn_peakRatio_mean": 0.7707386058894674,
+    "case7_fixed_crn_peakRatio_se": 0.0009774739342006628,
+    "case7_ode_eps023_peakRatio": 0.7615293267915898,
+    "case7_ode_eps023_atT0Ratio": 0.19167877974984238,
+    "case7_exact_clamping_e_star_sq_over_d_sq_eps023": 0.12066051224494076,
+    "case7_sigma384_atT0Ratio": 0.12067125666786023,
+    "case7_sigma384_maxL_over_Lc": 7.287170158780413,
+    "case7_exact_eq_L_over_Lc_eps023": 7.28771552013637,
+    "case4_exact_peakRatio": 0.9999990000010001,
+    "onestep_dt05_legacy_pconv_bias": 0.013743568313030946,
+    "onestep_dt05_legacy_pllost_bias": 0.13476893105049392,
+    "ctmc_exact_inhom_L_t6": 3.5147394751167975,
+    "ctmc_sim_L_t6": 3.52914,
+    "ctmc_bulkseed_L_t6": 2.88387,
+    "ctmc_legacy_L_t6": 2.95367,
+    "depleted_closure_max_rel_energy_err": 8.462217866587662e-15,
+    "mb2025_08um_a0_eff_star": 878.323439747608,
+    "mb2025_10um_a0_star": 530.005661558011,
+    "bgv2026_eta_a0_800_printed_eq12": 0.6049824561403271,
+    "bgv2026_eta_a0_800_mb2025_shifted": 0.5743859649122537
+  },
+  "theorems": [
+    "Theorem 1: Exact principal eigenvalue Gamma (matching MB2025 Eq. 17 under L=2*N_p), unique chi_*, strict Lambert-W0 lower bound, and closed-form extinction probability q_L",
+    "Theorem 2: Global positivity & universal intensity ceiling 1/(1+1/L_c), exact positive Perron-Frobenius Lyapunov identity, particle-creation inertia criterion, and adiabatic turning-point overshoot scaling O(sqrt(ln L_c / sigma))",
+    "Theorem 3: Exact competing-risks multinomial kernel, exact gamma=1 mass-shift bias delta(dt) = (1/2) W_cr eps dt^2 + O(dt^3), and exact L=2 escape ratio 1 + exp(-eps*dt)",
+    "Theorem 4: Exact Gaussian adiabatic absorption fraction eta_BGV = (1/2) erfc((t_a - t_0)/sigma) and exact discrete energy conservation for the irreversible depletion closure"
+  ],
+  "sources_opened": [
+    "https://arxiv.org/abs/1004.5398",
+    "https://arxiv.org/abs/1512.05174",
+    "https://arxiv.org/abs/2402.04225",
+    "https://arxiv.org/abs/2508.15984",
+    "https://arxiv.org/abs/2611.15519",
+    "https://arxiv.org/abs/2203.00019 (abstract/metadata only)"
+  ],
+  "disclosures": [
+    "Laboratory demonstration required by PC-013080 remains open.",
+    "Operator-splitting residual at dt=0.2 in CTMC bench (-3.1%) disclosed; extra fine-dt CTMC sweep blocked by transient scheduler limit.",
+    "Case 3 unscreened runaway hits >2^53 in 1024/1024 repaired runs and >1e14 fallback counters.",
+    "0D irreversible depletion closure omits spatial wave escape (96.7-98.1% absorption vs ~70% 1D3V PIC at a0=800).",
+    "Convention discrepancies in arXiv:2611.15519 Eqs. (8), (12)-(13) vs arXiv:2402.04225 Eq. (20) explicitly documented."
+  ]
+}

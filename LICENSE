@@ -1,0 +1,7 @@
+# License
+
+Materials in this repository are licensed as follows, matching the Physics Commons submission terms:
+
+- **Code** (`solve_fixed.cpp.gz`, `verify.py`, `verify.sh`, and verification scripts): **Apache License 2.0** (https://www.apache.org/licenses/LICENSE-2.0).
+- **Text and data** (`README.md`, `proof.md`, `log.md`, `summary.json`, `check_output.txt`, `data/`, `manifests/`): **Creative Commons Attribution 4.0 International (CC BY 4.0)** (https://creativecommons.org/licenses/by/4.0/).
+- **Archived precomputed baseline** (`archive/solve.cpp`, `archive/results_0.json.gz`–`archive/results_3.json.gz`): preserved verbatim from the pre-existing benchmark run for forensic audit and reproducibility under the same terms (code Apache-2.0, data CC BY 4.0).
