@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deterministic self-contained verifier and 14-test tamper suite for PC-13080."""
+"""Deterministic self-contained verifier and 18-test tamper suite for PC-13080."""
 
 import gzip
 import hashlib
@@ -79,6 +79,23 @@ def lambert_w0_real(x: float) -> float:
         f = w * ew - x
         denom = ew * (w + 1.0) - (w + 2.0) * f / (2.0 * w + 2.0)
         dw = f / denom
+        w -= dw
+        if abs(dw) <= 1e-15 * (1.0 + abs(w)):
+            break
+    return w
+
+
+def lambert_w0_log(logx: float) -> float:
+    """Solve w + ln(w) = logx for w > 0 accurately at arbitrarily large logx."""
+    if logx < 2.0:
+        x = math.exp(logx)
+        w = math.log(1.0 + x) if x > 1.0 else x / (1.0 + x)
+    else:
+        l2 = math.log(logx)
+        w = logx - l2 + l2 / logx
+    for _ in range(80):
+        f = w + math.log(w) - logx
+        dw = f / (1.0 + 1.0 / w)
         w -= dw
         if abs(dw) <= 1e-15 * (1.0 + abs(w)):
             break
@@ -202,6 +219,68 @@ def verify_theorems_and_data(base: Path) -> None:
     assert all(overshoots[i] > overshoots[i + 1] > 0.0 for i in range(len(overshoots) - 1))
     assert abs(runs[-1]["cases"][1]["atT0Ratio"]["mean"] - eq_r) < 1e-4
     assert abs(runs[-1]["cases"][1]["maxLeptons"]["mean"] / 1e6 - eq_L) < 2e-3
+
+    # Theorem 2(4) (revised): Riccati turning-point profile, Lambert-W0 sandwich,
+    # fixed-Lc adiabatic equilibrium limit, and divergence of the retracted naive formula.
+    e5b = load_json(base / "data" / "exp5b_turning_point_asymptotics.json")
+    cs23 = chi_star_bisect(0.23)
+    es23 = math.sqrt(cs23 - 1e-4)
+    wrs23, wcs23 = wr(cs23), wc(cs23)
+    nu0_23 = 0.23 * (wcs23 + 0.23) / (wcs23 + 0.46)
+    he = 1e-6
+    gp23 = (gamma_exact((es23 + he) ** 2 + 1e-4, 0.23, 0.23) - gamma_exact((es23 - he) ** 2 + 1e-4, 0.23, 0.23)) / (2.0 * he)
+    for key, drv in [("case7_params", 2.3), ("case6_params", 1.7)]:
+        prm = e5b[key]
+        alp = math.sqrt(2.0 * math.log(drv / es23))
+        kap = gp23 * es23 * alp
+        assert abs(prm["chi_star"] - cs23) < 1e-10
+        assert abs(prm["e_star"] - es23) < 1e-10
+        assert abs(prm["alpha"] - alp) < 1e-10
+        assert abs(prm["nu0"] - nu0_23) < 1e-10
+        assert abs(prm["kappa"] - kap) < 1e-7
+    # Exact fixed-Lc=1e6 inhomogeneous steady state: R0(chi_eq) == 1 - 1/L_eq and e_eq < e_*
+    lim7 = e5b["case7_Lc1e6_adiabatic_limit"]
+    L_eq = lim7["L_eq_t0"]
+    e_eq = lim7["e_eq_t0"]
+    assert abs(e_eq - 2.3 / math.sqrt(1.0 + L_eq / 1e6)) < 1e-12
+    chi_eq = e_eq * e_eq + 1e-4
+    r0_eq = 2.0 * wr(chi_eq) * wc(chi_eq) / (0.23 * (wc(chi_eq) + 0.23))
+    assert abs(r0_eq - (1.0 - 1.0 / L_eq)) < 1e-12
+    assert lim7["e_eq_t0_minus_e_star"] < 0.0
+    assert abs(lim7["e_eq_t0_minus_e_star"] - (e_eq - es23)) < 1e-14
+    # Cross-check exp5 sigma=384 overshoot consistency
+    cc = e5b["exp5_sigma384_crosscheck"]
+    assert abs(cc["atT0Ratio"] - runs[-1]["cases"][1]["atT0Ratio"]["mean"]) < 1e-12
+    assert abs(cc["dI_overshoot"] - overshoots[-1]) < 1e-12
+    assert abs(cc["dI_overshoot"] - 0.05358459375719658) < 1e-10
+    # Fixed-Lc=1e6 scan: old naive formula diverges away from 1 while Riccati converges to 1
+    by_sig = {int(r["sigma"]): r for r in e5b["case7_fixed_Lc1e6_scan"]}
+    assert by_sig[384]["ratio_old_over_actual"] > 1.4
+    assert by_sig[3000]["ratio_old_over_actual"] > by_sig[384]["ratio_old_over_actual"] > 1.4
+    assert by_sig[20000]["ratio_old_over_actual"] > by_sig[3000]["ratio_old_over_actual"]
+    assert by_sig[500000]["ratio_old_over_actual"] > by_sig[20000]["ratio_old_over_actual"]
+    errs_ric = [abs(by_sig[sg]["ratio_riccati_over_actual"] - 1.0) for sg in [384, 3000, 20000, 100000, 500000]]
+    assert all(errs_ric[i] > errs_ric[i + 1] for i in range(len(errs_ric) - 1))
+    assert errs_ric[-1] < 0.005
+    # Fixed-mu=1e-4 similarity convergence
+    sim4 = [r for r in e5b["case7_fixed_mu_similarity"] if r["mu"] == 1e-4]
+    sim4.sort(key=lambda r: r["sigma"])
+    sim_errs = [abs(r["g_actual"] - r["riccati_sup_exact"]) for r in sim4]
+    assert all(sim_errs[i] > sim_errs[i + 1] for i in range(len(sim_errs) - 1))
+    assert sim_errs[-1] < 0.03
+    # Riccati vs exact Lambert-W0 sandwich for all tested mu (u_* >= 4)
+    for row in e5b["riccati_lambert_sandwich"]:
+        log_inv_c = -math.log(row["mu"]) - 0.5 * math.log(2.0 * math.pi)
+        ust = math.sqrt(lambert_w0_log(2.0 * log_inv_c))
+        u1 = math.sqrt(lambert_w0_log(2.0 * (log_inv_c + math.log(1.0 + 10.0 / (ust * ust)))))
+        lb = ust - 1.0 / ust
+        ub = u1 - (1.0 - row["mu"]) / u1
+        assert ust >= 4.0
+        assert abs(ust - row["u_star"]) < 1e-10
+        assert abs(lb - row["lambert_lb"]) < 1e-10
+        assert abs(ub - row["lambert_ub"]) < 1e-10
+        assert lb <= row["riccati_g_max"] <= ub, f"Lambert-W0 sandwich violated at mu={row['mu']}"
+        assert row["sandwich_holds"] is True
 
     # Theorem 3: exact one-step competing-risks identities & bias.
     for key in ["onestep_dt_0.5", "onestep_dt_0.1"]:
@@ -361,6 +440,10 @@ def run_tamper_tests(base: Path) -> int:
         ("T12_unbalanced_dollar_proof", lambda d: (d / "proof.md").write_text((d / "proof.md").read_text(encoding="utf-8") + "\nDangling $math\n", encoding="utf-8"), verify_docs_and_manifest),
         ("T13_repo_manifest_sha256", lambda d: mutate_json(d / "manifests" / "repo_manifest.json", lambda x: x["files"][0].__setitem__("sha256", "0" * 64)), verify_docs_and_manifest),
         ("T14_adiabatic_sigma384_tamper", lambda d: mutate_json(d / "data" / "exp5_adiabatic_sigma_scan.json", lambda x: x["runs"][-1]["cases"][1]["atT0Ratio"].__setitem__("mean", 0.5)), verify_theorems_and_data),
+        ("T15_exp5b_old_ratio_tamper", lambda d: mutate_json(d / "data" / "exp5b_turning_point_asymptotics.json", lambda x: [r for r in x["case7_fixed_Lc1e6_scan"] if int(r["sigma"]) == 20000][0].__setitem__("ratio_old_over_actual", 1.0)), verify_theorems_and_data),
+        ("T16_exp5b_sandwich_tamper", lambda d: mutate_json(d / "data" / "exp5b_turning_point_asymptotics.json", lambda x: x["riccati_lambert_sandwich"][0].__setitem__("riccati_g_max", 5.0)), verify_theorems_and_data),
+        ("T17_exp5b_adiabatic_sign_tamper", lambda d: mutate_json(d / "data" / "exp5b_turning_point_asymptotics.json", lambda x: x["case7_Lc1e6_adiabatic_limit"].__setitem__("e_eq_t0_minus_e_star", 1.0e-8)), verify_theorems_and_data),
+        ("T18_exp5b_similarity_tamper", lambda d: mutate_json(d / "data" / "exp5b_turning_point_asymptotics.json", lambda x: [r for r in x["case7_fixed_mu_similarity"] if r["mu"] == 1e-4 and int(r["sigma"]) == 100000][0].__setitem__("g_actual", 2.0)), verify_theorems_and_data),
     ]
     for name, mfn, cfn in tests:
         expect_fail(name, mfn, cfn)
@@ -383,7 +466,7 @@ def main() -> int:
         "c6_subsample_crossings": arch_info["c6_sub"],
         "c6_noncritical": arch_info["c6_nc"],
         "tamper_tests_passed": n_tamper,
-        "tamper_tests_total": 14,
+        "tamper_tests_total": 18,
         "live_solver_replay": "PASS",
         "balanced_dollars": "PASS",
         "manifest_sha256": "PASS",

@@ -2,8 +2,9 @@
   "problem": "PC-013080",
   "short_id": "PC-13080",
   "claim": "partial result",
-  "title": "Partial result: forensic audit, exact branching/screening theorems, and repaired portable C++17 solver for PC-13080 synthetic QED-avalanche benchmark",
+  "title": "Partial result: forensic audit of our earlier unpublished 4-shard QED-avalanche sweep, four exact branching/screening theorems (with revised Riccati turning-point analysis), and repaired portable C++17 solver",
   "experimental_problem_status": "open",
+  "archive_provenance": "archive/solve.cpp and archive/results_0..3.json.gz are our own earlier unpublished internal exploratory sweep (2026-12-18/19; shared multi-problem synthetic scoping harness covering PC-3143, PC-3144, PC-3149, PC-2632, PC-13080, PC-1155). They were not public prior to this submission and are not an established public benchmark; defects B1-B10 are bugs in our own earlier prototype script.",
   "archive_reproduction": {
     "shards": 4,
     "total_rows": 8192,
@@ -43,8 +44,22 @@
     "case7_ode_eps023_atT0Ratio": 0.19167877974984238,
     "case7_exact_clamping_e_star_sq_over_d_sq_eps023": 0.12066051224494076,
     "case7_sigma384_atT0Ratio": 0.12067125666786023,
+    "case7_sigma384_atT0_rel_err_pct": 0.008904672058425793,
     "case7_sigma384_maxL_over_Lc": 7.287170158780413,
+    "case7_sigma384_maxL_over_Lc_rel_err_pct": -0.007483296438364591,
     "case7_exact_eq_L_over_Lc_eps023": 7.28771552013637,
+    "case7_sigma384_dI_overshoot": 0.05358459375719658,
+    "case7_sigma384_de_actual": 0.16114845743746686,
+    "case7_sigma384_de_old_naive": 0.23317315211076253,
+    "case7_sigma384_ratio_old_over_actual": 1.446946224713163,
+    "case7_sigma384_de_riccati": 0.1751804641634183,
+    "case7_sigma384_ratio_riccati_over_actual": 1.08707503007072,
+    "case7_sigma3000_ratio_old_over_actual": 1.584371464167794,
+    "case7_sigma3000_ratio_riccati_over_actual": 1.034914796582681,
+    "case7_sigma20000_ratio_old_over_actual": 1.841247272100856,
+    "case7_sigma20000_ratio_riccati_over_actual": 1.014002460065645,
+    "case7_Lc1e6_adiabatic_e_eq_minus_e_star": -1.067657118269949e-08,
+    "case7_sigma_mu_eq_1": 24310178.64005826,
     "case4_exact_peakRatio": 0.9999990000010001,
     "onestep_dt05_legacy_pconv_bias": 0.013743568313030946,
     "onestep_dt05_legacy_pllost_bias": 0.13476893105049392,
@@ -60,7 +75,7 @@
   },
   "theorems": [
     "Theorem 1: Exact principal eigenvalue Gamma (matching MB2025 Eq. 17 under L=2*N_p), unique chi_*, strict Lambert-W0 lower bound, and closed-form extinction probability q_L",
-    "Theorem 2: Global positivity & universal intensity ceiling 1/(1+1/L_c), exact positive Perron-Frobenius Lyapunov identity, particle-creation inertia criterion, and adiabatic turning-point overshoot scaling O(sqrt(ln L_c / sigma))",
+    "Theorem 2: Global positivity & universal intensity ceiling 1/(1+1/L_c), exact positive Perron-Frobenius Lyapunov identity, finite-L_c steady state R_0(chi_eq) = 1 - 1/L_eq < 1 (e_eq < e_*), formal particle-creation inertia criterion, and (revised) universal Riccati turning-point profile w_mu' = (u - w_mu)*w_mu + mu with exact two-sided Lambert-W0 bounds u_* - 1/u_* <= g_mu < u_1 - (1-mu)/u_1 (u_* >= 4) and g_mu = 0 for mu >= 1 (2D->1D slow-manifold link explicitly labeled a leading-order matched-asymptotic reduction)",
     "Theorem 3: Exact competing-risks multinomial kernel, exact gamma=1 mass-shift bias delta(dt) = (1/2) W_cr eps dt^2 + O(dt^3), and exact L=2 escape ratio 1 + exp(-eps*dt)",
     "Theorem 4: Exact Gaussian adiabatic absorption fraction eta_BGV = (1/2) erfc((t_a - t_0)/sigma) and exact discrete energy conservation for the irreversible depletion closure"
   ],
@@ -77,6 +92,7 @@
     "Operator-splitting residual at dt=0.2 in CTMC bench (-3.1%) disclosed; extra fine-dt CTMC sweep blocked by transient scheduler limit.",
     "Case 3 unscreened runaway hits >2^53 in 1024/1024 repaired runs and >1e14 fallback counters.",
     "0D irreversible depletion closure omits spatial wave escape (96.7-98.1% absorption vs ~70% 1D3V PIC at a0=800).",
-    "Convention discrepancies in arXiv:2611.15519 Eqs. (8), (12)-(13) vs arXiv:2402.04225 Eq. (20) explicitly documented."
+    "Convention discrepancies in arXiv:2611.15519 Eqs. (8), (12)-(13) vs arXiv:2402.04225 Eq. (20) explicitly documented.",
+    "revision-1: Retracted fixed-L_c naive O(sqrt(ln L_c / sigma)) claim in Theorem 2(4); replaced by exact Riccati profile theorem + Lambert-W0 sandwich + fixed-L_c equilibrium limit (with 2D->1D slow-manifold link labeled a leading-order matched-asymptotic reduction), corrected the sigma=384 0.0089% pulse-center intensity vs 0.0536 intensity / +44.7% old field overshoot figures, and plainly disclosed that archive/solve.cpp and results_0..3.json.gz are our own earlier unpublished internal exploratory sweep."
   ]
 }
